@@ -109,7 +109,7 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   .hero h1 { max-width: 22ch; font-size: 4.75rem; }
   .hero .lead { margin-bottom: 3rem; }
 
-  /* Photo with the "Meet Your Expert" tab notched into the top-right corner */
+  /* Photo with the "Based in Ponteland" tab notched into the top-right corner */
   .hero-image { position: relative; }
   .hero-image img {
     display: block; width: 100%; height: auto;
@@ -124,7 +124,6 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
     /* the pale "cut" around the tab */
     box-shadow: -0.75rem 0.75rem 0 0 var(--pale);
   }
-  .hero-image .tab:hover, .hero-image .tab:focus-visible { background: var(--blue); }
 
   .steps { padding: 3rem 0 4rem; }
   .steps ol {
