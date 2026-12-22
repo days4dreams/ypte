@@ -66,6 +66,26 @@ $description = 'Property tax advice for landlords and property investors from Ch
     <div class="wrap">
       <h1>Professional property tax advice, meets years of personal experience.</h1>
       <p class="lead">We're Chartered Tax Advisers who also happen to be property investors. That's fifteen years with leading firms, plus plenty of hands-on buying, selling and structuring of our own.</p>
+
+      <!-- Desktop only: the large photo with the "Meet Your Expert" tab
+           cut into its corner, as on the original Wix page. -->
+      <div class="hero-image desktop-only">
+        <img src="/images/hero.webp" srcset="/images/hero-1000.webp 1000w, /images/hero.webp 1600w" sizes="(min-width: 72rem) 72rem, 100vw" alt="A bright, modern kitchen in a family home" width="1600" height="672">
+        <a class="tab" href="<?= e($site['sister_url']) ?>">Meet Your Expert</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desktop only: the four steps from the original page. -->
+  <section class="steps desktop-only">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <ol>
+        <li><span>01</span><h3>Find the service that suits</h3><p>Whether you're a landlord, an investor or just starting out.</p></li>
+        <li><span>02</span><h3>Tailor your package</h3><p>Limited company or personal ownership, with clear, up-front pricing.</p></li>
+        <li><span>03</span><h3>Time to talk</h3><p>We go through your documents and deadlines together.</p></li>
+        <li><span>04</span><h3>Sit back and relax</h3><p>We take it from there, and keep you in the loop.</p></li>
+      </ol>
     </div>
   </section>
 
