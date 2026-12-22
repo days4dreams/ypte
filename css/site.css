@@ -109,20 +109,22 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   .hero h1 { max-width: 22ch; font-size: 4.75rem; }
   .hero .lead { margin-bottom: 3rem; }
 
-  /* Photo with the "Based in Ponteland" tab notched into the top-right corner */
+  /* Photo with the "Based in Ponteland" tab notched into the top-left corner */
   .hero-image { position: relative; }
   .hero-image img {
     display: block; width: 100%; height: auto;
     border-radius: var(--radius);
   }
   .hero-image .tab {
-    position: absolute; top: 0; right: 0;
+    position: absolute; top: 0; left: 0;
     padding: 1.1rem 2.25rem;
     background: var(--navy); color: var(--white);
     font-weight: 500; text-decoration: none;
-    border-radius: 0 var(--radius) 0 var(--radius);
-    /* the pale "cut" around the tab */
-    box-shadow: -0.75rem 0.75rem 0 0 var(--pale);
+    border-radius: 0 0 var(--radius) 0;
+    /* the pale "cut" around the tab, flush with the photo's edges */
+    border: solid var(--pale);
+    border-width: 0 0.75rem 0.75rem 0;
+    background-clip: padding-box;
   }
 
   .steps { padding: 3rem 0 4rem; }

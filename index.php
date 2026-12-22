@@ -68,9 +68,9 @@ $description = 'Property tax advice for landlords and property investors from Ch
       <p class="lead">We're Chartered Tax Advisers who also happen to be property investors. That's fifteen years with leading firms, plus plenty of hands-on buying, selling and structuring of our own.</p>
 
       <!-- Desktop only: the large photo with the "Based in Ponteland" tab
-           cut into its corner, as on the original Wix page. -->
+           cut into its top-left corner. -->
       <div class="hero-image desktop-only">
-        <img src="/images/hero.webp" srcset="/images/hero-1000.webp 1000w, /images/hero.webp 1600w" sizes="(min-width: 72rem) 72rem, 100vw" alt="A bright, modern kitchen in a family home" width="1600" height="672">
+        <img src="/images/hero.webp" alt="The River Pont and Ponteland Bridge in autumn, with the Diamond Inn" width="1024" height="430">
         <span class="tab">Based in Ponteland</span>
       </div>
     </div>
@@ -117,6 +117,7 @@ $description = 'Property tax advice for landlords and property investors from Ch
       <li><a href="<?= e($site['facebook']) ?>">Facebook</a></li>
       <li><a href="<?= e($site['instagram']) ?>">Instagram</a></li>
     </ul>
+    <p class="small">Photo: <a href="https://www.geograph.org.uk/photo/2147550">River Pont, Ponteland</a> &copy; Andrew Curtis, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> (cropped)</p>
     <p class="small">Company registration number <?= e($site['company_no']) ?> &middot; &copy; <?= date('Y') ?> YPTE &middot; Website by <a href="https://www.greensmokestudio.com">Green Smoke Studio</a></p>
   </div>
 </footer>
