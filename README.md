@@ -40,13 +40,22 @@ variables → Actions):
 To roll back: Actions → "Deploy to Krystal" → "Run workflow", and paste the
 commit ID of the version you want live.
 
+## Where the DNS lives
+
+The DNS for yourpropertytaxexpert.co.uk is managed in the **KRYSTAL client
+area** (krystal.io → My Domains → DNS Records), on KRYSTAL's separate DNS
+service (kloudns nameservers). It is **not** the DNS shown in cPanel or WHM:
+changes there do nothing for this domain. Email runs on Microsoft 365, so
+leave the MX, autodiscover, MS=, SPF and DKIM records alone.
+
 ## Going live on yourpropertytaxexpert.co.uk
 
 1. Check the page on its test address.
 2. In `robots.txt`, change `Disallow: /` to `Allow: /` and merge.
-3. Screenshot the domain's DNS records (Microsoft 365 email: MX, autodiscover,
-   TXT). Only the website records change; the email records must stay.
-4. Point the domain's A record (and www) at the Unity server,
-   185.199.220.117. Keep every email record exactly as it is.
+3. In the ypte cPanel: Domains → Create A New Domain →
+   yourpropertytaxexpert.co.uk, with "Share document root" ticked.
+4. In the KRYSTAL client area DNS (see above): A record → 185.199.220.117,
+   CNAME www → yourpropertytaxexpert.co.uk. Change nothing else.
+   Then run AutoSSL for the account in WHM.
 5. Check https://www.yourpropertytaxexpert.co.uk loads with a padlock, then
    cancel the Wix plan.

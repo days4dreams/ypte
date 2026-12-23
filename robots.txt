@@ -1,7 +1,2 @@
-# While the site is on its temporary test address, keep it out of search
-# results. When it goes live on yourpropertytaxexpert.co.uk, replace both
-# lines below with:
-#   User-agent: *
-#   Allow: /
 User-agent: *
-Disallow: /
+Allow: /
