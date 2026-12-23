@@ -5,11 +5,17 @@ DirectoryIndex index.php
 RewriteEngine On
 
 # One address for the whole site: https://www.yourpropertytaxexpert.co.uk
-# Also sends the old preview address (ypte.greensmokestudio.com) here.
 # .well-known is left alone: the hosting uses it to renew the certificate.
+
+# The old preview address (ypte.greensmokestudio.com) goes to the real site.
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
 RewriteCond %{REQUEST_URI} !^/\.well-known/
-RewriteCond %{HTTP_HOST} ^((www\.)?yourpropertytaxexpert\.co\.uk|(www\.)?ypte\.greensmokestudio\.com)$ [NC]
+RewriteCond %{HTTP_HOST} ^(www\.)?ypte\.greensmokestudio\.com$ [NC]
+RewriteRule ^ https://www.yourpropertytaxexpert.co.uk%{REQUEST_URI} [R=301,L,NE]
+
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^(www\.)?yourpropertytaxexpert\.co\.uk$ [NC]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} !^www\. [NC]
 RewriteRule ^ https://www.yourpropertytaxexpert.co.uk%{REQUEST_URI} [R=301,L,NE]
